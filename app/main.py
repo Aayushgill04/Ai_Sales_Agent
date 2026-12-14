@@ -1,4 +1,4 @@
-"""Main FastAPI Application for Huvo AI Northstar Homes Conversational Agent."""
+"""Main FastAPI Application for Northstar Homes Conversational Agent."""
 
 import os
 from pathlib import Path

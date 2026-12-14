@@ -19,7 +19,7 @@ from app.analytics import AnalyticsService
 
 def run_all_scenarios():
     print("=" * 80)
-    print(" HUVO AI — NORTHSTAR HOMES AI AGENT EVALUATION SUITE")
+    print(" NORTHSTAR HOMES AI AGENT EVALUATION SUITE")
     print("=" * 80)
 
     client = LLMClient()
@@ -109,7 +109,7 @@ def run_all_scenarios():
         }
     ]
 
-    results_md = ["# Huvo AI Agent — Scenario Evaluation Results\n"]
+    results_md = ["# Tara AI Agent — Scenario Evaluation Results\n"]
     results_md.append("This document records the automated verification of the **Northstar Homes AI Sales Agent** across all key customer scenarios required by the assignment specification.\n")
     results_md.append("| # | Scenario | Category | Expected Behaviour | Status |")
     results_md.append("|---|----------|----------|-------------------|--------|")

@@ -1,4 +1,4 @@
-# Huvo AI Agent — Scenario Evaluation Results
+# Tara AI Agent — Scenario Evaluation Results
 
 This document records the automated verification of the **Northstar Homes AI Sales Agent** across all key customer scenarios required by the assignment specification.
 
