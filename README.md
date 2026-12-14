@@ -1,4 +1,4 @@
-# Huvo AI — Forward Deployed Engineer Assignment
+# Tara — Multilingual Conversational AI Sales Agent
 ### Conversational AI Sales Agent for Northstar Homes (`Northstar One`, Sector 79, Gurugram)
 
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/downloads/)
@@ -9,7 +9,7 @@
 ---
 
 ## 🌟 Executive Overview
-This repository contains the complete implementation for the **Huvo AI Forward Deployed Engineer Assignment**.
+This repository contains a conversational AI sales agent for a residential real-estate project, built end to end: prompt design, FastAPI backend, tool calling, web UI and automated evaluation.
 
 We have built a production-grade, conversational sales agent named **"Tara"**, representing **Northstar Homes** for the flagship luxury residential project **Northstar One** in **Sector 79, Gurugram**.
 
@@ -112,8 +112,8 @@ The agent dynamically matches the customer's language and dialect:
 ### 2. Clone and Setup Environment
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/huvo-ai-assignment.git
-cd huvo-ai-assignment
+git clone https://github.com/Aayushgill04/Ai_Sales_Agent.git
+cd Ai_Sales_Agent
 
 # (Optional) Create virtual environment
 python -m venv venv
@@ -255,4 +255,4 @@ python tests/run_scenarios.py
 ---
 
 ## 📄 License
-This project is submitted for the **Huvo AI Forward Deployed Engineer Assignment**. Open sourced under the [MIT License](LICENSE).
+Open sourced under the [MIT License](LICENSE).
